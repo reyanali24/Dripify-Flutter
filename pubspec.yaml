@@ -1,0 +1,44 @@
+name: dripify_flutter
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  geocoding: ^3.0.0
+  geolocator: ^13.0.0
+  firebase_core: ^4.2.1
+  firebase_auth: ^6.1.2
+  cloud_firestore: ^6.1.0
+  firebase_storage: ^13.0.4
+  firebase_messaging: ^16.0.4
+  image_picker: ^1.2.1
+  carousel_slider: ^4.2.1
+  intl: ^0.18.0
+  http: ^1.1.0
+  uuid: ^4.2.1
+  fl_chart: ^0.66.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+# CONFIGURATION FOR APP ICON (Launcher)
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"
+  min_sdk_android: 21
+
+# CONFIGURATION FOR FLUTTER ASSETS
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon.png
